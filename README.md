@@ -156,6 +156,5 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 ## Output
 <img width="1600" height="826" alt="WhatsApp Image 2026-12-05 at 9 40 55 PM" src="https://github.com/user-attachments/assets/bd8448eb-1a17-49ba-9ea1-38e89d30e1de" />
 ## Result
-
 Thus, the 4-bit Synchronous Up-Counter was designed, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
 
