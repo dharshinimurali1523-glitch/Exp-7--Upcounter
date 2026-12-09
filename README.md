@@ -154,7 +154,8 @@ count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected state transition table.
 
 ## Output
-<img width="1600" height="826" alt="WhatsApp Image 2026-12-05 at 9 40 55 PM" src="https://github.com/user-attachments/assets/bd8448eb-1a17-49ba-9ea1-38e89d30e1de" />
+<img width="1920" height="1080" alt="Screenshot (75)" src="https://github.com/user-attachments/assets/8cef9f40-4494-45df-8fd5-321a5efc127a" />
+
 ## Result
 
 Thus, the 4-bit Synchronous Up-Counter was designed, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
